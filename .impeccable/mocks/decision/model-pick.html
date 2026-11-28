@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>Postmark – Home</title>
+<style>
+:root{--ground:#EEF2F8;--air:#1E4FA8;--navy:#0F1E3D;--ink2:#4B5A78;--red:#D23B2F;--sheet:#FFFFFF;--rule:#D3DBEA}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:390px;height:844px;overflow:hidden;background:var(--ground);color:var(--navy);font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.num{font-variant-numeric:tabular-nums}
+.status{height:50px;display:flex;align-items:center;justify-content:space-between;font:600 17px/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;padding:0 32px}
+.nav{display:flex;justify-content:flex-end;padding:0 20px;height:40px;align-items:center}
+h1{font:700 34px/1.1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;padding:4px 20px 14px}
+.env{margin:0 16px;background:var(--sheet);border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(15,30,61,.06),0 8px 24px rgba(15,30,61,.07)}
+.edge{height:8px;background:repeating-linear-gradient(-45deg,var(--red) 0 12px,#fff 12px 18px,var(--air) 18px 30px,#fff 30px 36px)}
+.stampwrap{position:relative;height:190px}
+.stamp{position:absolute;left:18px;top:18px}
+.cancel{position:absolute;left:150px;right:0;top:52px}
+.addr{position:absolute;left:176px;right:18px;top:118px}
+.addr b{display:block;font:600 17px/1.25 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+.addr span{font:400 14px/1.35 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:var(--ink2)}
+.sec{padding:22px 20px 8px;font:600 13px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+.list{margin:0 16px;background:var(--sheet);border-radius:14px}
+.row{display:flex;align-items:center;gap:12px;padding:12px 14px;border-top:1px solid var(--rule);font:400 17px/1.2 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+.row:first-child{border-top:none}
+.row .n{margin-left:auto;color:var(--ink2);font-size:15px}
+.tick{width:22px;height:22px;flex:none}
+.row.ret{color:var(--red);align-items:flex-start}
+.row.ret small{display:block;font:400 13px/1.3 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;margin-top:3px}
+.bar{position:absolute;left:0;right:0;bottom:0;background:rgba(238,242,248,.94);border-top:1px solid var(--rule);padding:12px 16px 30px}
+.btn{height:52px;background:var(--air);color:#fff;font:600 17px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;display:grid;place-items:center;border-radius:14px}
+.foot{text-align:center;font:400 13px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:var(--ink2);margin-top:9px}
+.home{position:absolute;bottom:8px;left:50%;width:134px;height:5px;margin-left:-67px;border-radius:3px;background:var(--navy)}
+</style></head><body>
+<div class="status"><span class="num">9:41</span><svg width="70" height="12" viewBox="0 0 70 12" fill="#0F1E3D"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2" width="3" height="10" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="42" y="1" width="24" height="11" rx="3" fill="none" stroke="#0F1E3D"/><rect x="44" y="3" width="18" height="7" rx="1.5"/></svg></div>
+<div class="nav"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E4FA8" stroke-width="1.6"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></div>
+<h1>Delivered</h1>
+<section class="env">
+  <div class="edge"></div>
+  <div class="stampwrap">
+    <svg class="stamp" width="150" height="150" viewBox="0 0 150 150" aria-label="Postmark: 26 November, 07:42">
+      <defs><path id="ring" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs>
+      <circle cx="75" cy="75" r="70" fill="none" stroke="#1E4FA8" stroke-width="2.5"/>
+      <circle cx="75" cy="75" r="44" fill="none" stroke="#1E4FA8" stroke-width="1.5"/>
+      <text font-family="-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#1E4FA8"><textPath href="#ring">BETTER MI FITNESS SYNC · APPLE HEALTH ·</textPath></text>
+      <text x="75" y="70" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,sans-serif" font-size="22" font-weight="800" fill="#1E4FA8">26 NOV</text>
+      <text x="75" y="93" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#1E4FA8" style="font-variant-numeric:tabular-nums">07:42</text>
+    </svg>
+    <svg class="cancel" height="56" viewBox="0 0 220 56" preserveAspectRatio="none" fill="none" stroke="#1E4FA8" stroke-width="2.2" opacity=".85">
+      <path d="M0 8 q14 -8 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0"/>
+      <path d="M0 24 q14 -8 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0"/>
+      <path d="M0 40 q14 -8 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0"/>
+    </svg>
+    <div class="addr"><b>12 of 13 delivered</b><span class="num">3 hours ago · next pickup around 10:40</span></div>
+  </div>
+</section>
+<div class="sec">Delivered to Apple Health</div>
+<div class="list num">
+  <div class="row"><svg class="tick" viewBox="0 0 22 22"><circle cx="11" cy="11" r="10" fill="#1E4FA8"/><path d="M6.5 11.3l3 3 6-6.3" stroke="#fff" stroke-width="2" fill="none"/></svg>Heart rate<span class="n">1,008</span></div>
+  <div class="row"><svg class="tick" viewBox="0 0 22 22"><circle cx="11" cy="11" r="10" fill="#1E4FA8"/><path d="M6.5 11.3l3 3 6-6.3" stroke="#fff" stroke-width="2" fill="none"/></svg>Sleep<span class="n">7 nights</span></div>
+  <div class="row"><svg class="tick" viewBox="0 0 22 22"><circle cx="11" cy="11" r="10" fill="#1E4FA8"/><path d="M6.5 11.3l3 3 6-6.3" stroke="#fff" stroke-width="2" fill="none"/></svg>Steps<span class="n">105</span></div>
+  <div class="row ret"><svg class="tick" viewBox="0 0 22 22"><circle cx="11" cy="11" r="9.2" fill="none" stroke="#D23B2F" stroke-width="1.6"/><path d="M7.5 7.5l7 7M14.5 7.5l-7 7" stroke="#D23B2F" stroke-width="1.8"/></svg><span>Workouts — returned<small>Allow Workouts in Health → Sharing</small></span></div>
+</div>
+<div class="bar"><div class="btn">Sync now</div><p class="foot">Background pickup about every 3 hours</p></div>
+<div class="home"></div>
+</body></html>

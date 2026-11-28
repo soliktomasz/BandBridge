@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>Lab Report – Home</title>
+<style>
+:root{--ground:#E7EFE9;--lab:#1F4D3A;--ink:#15201B;--ink2:#4A5D53;--flag:#D2452B;--sheet:#FFFFFF;--rule:#C9D6CD;--band:#CFE3D5}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:390px;height:844px;overflow:hidden;background:var(--ground);color:var(--ink);font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.num{font-variant-numeric:tabular-nums}
+header{background:var(--lab);color:#fff;padding:0 20px 22px}
+.status{height:50px;display:flex;align-items:center;justify-content:space-between;font:600 17px/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;padding:0 12px}
+.nav{display:flex;justify-content:space-between;align-items:center;height:40px}
+.who{display:flex;align-items:center;gap:8px;font:500 15px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:#D6E6DC}
+.who i{width:28px;height:28px;border-radius:50%;background:#2F6B52;display:grid;place-items:center;font:600 13px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-style:normal;color:#fff}
+h1{font:700 34px/1.1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;margin-top:6px}
+.meta{font:400 15px/1.4 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:#CFE3D5;margin-top:4px}
+.verdict{margin:-0px 16px 0;background:var(--sheet);border:1px solid var(--rule);border-top:none;padding:16px 16px 14px}
+.vrow{display:flex;align-items:center;gap:10px}
+.mark{width:12px;height:12px;background:var(--lab);flex:none}
+.mark.hollow{background:none;border:1.5px solid var(--ink2)}
+.mark.struck{background:none;border:1.5px solid var(--flag);position:relative}
+.mark.struck:after{content:"";position:absolute;left:-3px;right:-3px;top:4px;height:1.5px;background:var(--flag);transform:rotate(-45deg)}
+.vtitle{font:700 22px/1.2 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.01em}
+.vsub{font:400 14px/1.4 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:var(--ink2);margin:4px 0 14px 22px}
+.range{position:relative;height:26px;margin:0 0 4px}
+.track{position:absolute;left:0;right:0;top:9px;height:8px;border:1px solid var(--rule)}
+.fresh{position:absolute;left:0;width:50%;top:9px;height:8px;background:var(--band)}
+.tick{position:absolute;left:6.25%;top:2px;width:2px;height:22px;background:var(--lab)}
+.axis{display:flex;justify-content:space-between;font:400 12px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:var(--ink2)}
+.axis b{font-weight:600;color:var(--lab)}
+.sec{display:flex;justify-content:space-between;padding:20px 20px 6px;font:600 12px/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+table{width:calc(100% - 32px);margin:0 16px;border-collapse:collapse;background:var(--sheet);border:1px solid var(--rule)}
+td{padding:11px 12px;border-top:1px solid var(--rule);font:400 16px/1.25 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;vertical-align:middle}
+tr:first-child td{border-top:none}
+td.m{display:flex;align-items:center;gap:10px}
+td.r,td.t{text-align:right;color:var(--ink2);font-size:15px;white-space:nowrap}
+td.r{width:64px}td.t{width:66px}
+tr.fail td{color:var(--flag)}
+tr.fail td.m span{text-decoration:line-through;text-decoration-thickness:1px}
+.note{font:400 13px/1.3 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:var(--flag);padding:0 12px 11px 34px;border-top:none!important}
+.bar{position:absolute;left:0;right:0;bottom:0;background:rgba(231,239,233,.94);border-top:1px solid var(--rule);padding:12px 16px 30px}
+.btn{height:52px;background:var(--lab);color:#fff;font:600 17px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;display:grid;place-items:center;border-radius:12px}
+.foot{text-align:center;font:400 13px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:var(--ink2);margin-top:9px}
+.home{position:absolute;bottom:8px;left:50%;width:134px;height:5px;margin-left:-67px;border-radius:3px;background:var(--ink)}
+</style></head><body>
+<header>
+  <div class="status"><span class="num">9:41</span><svg width="70" height="12" viewBox="0 0 70 12" fill="#fff"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2" width="3" height="10" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="42" y="1" width="24" height="11" rx="3" fill="none" stroke="#fff"/><rect x="44" y="3" width="18" height="7" rx="1.5"/></svg></div>
+  <div class="nav"><div class="who"><i>D</i>Demo User</div>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></div>
+  <h1>Report <span class="num">214</span></h1>
+  <p class="meta num">Reported today at 07:42 · Auto-sync on</p>
+</header>
+<section class="verdict">
+  <div class="vrow"><span class="mark"></span><span class="vtitle">12 of 13 received</span></div>
+  <p class="vsub">Workouts need Apple Health permission.</p>
+  <div class="range" aria-label="Last sync 3 hours ago, within the fresh range of 24 hours">
+    <div class="track"></div><div class="fresh"></div><div class="tick"></div>
+  </div>
+  <div class="axis num"><b>3 h ago</b><span>24 h</span><span>48 h</span></div>
+</section>
+<div class="sec"><span>Results</span><span>Records · Received</span></div>
+<table class="num">
+  <tr><td class="m"><span class="mark"></span>Heart rate</td><td class="r">1,008</td><td class="t">07:42</td></tr>
+  <tr><td class="m"><span class="mark"></span>Sleep</td><td class="r">7</td><td class="t">07:42</td></tr>
+  <tr><td class="m"><span class="mark"></span>Steps</td><td class="r">105</td><td class="t">07:42</td></tr>
+  <tr><td class="m"><span class="mark"></span>Blood oxygen</td><td class="r">21</td><td class="t">07:41</td></tr>
+  <tr class="fail"><td class="m"><span class="mark struck"></span><span>Workouts</span></td><td class="r">0</td><td class="t">Failed</td></tr>
+  <tr><td colspan="3" class="note">Turn on Workouts in Health → Sharing.</td></tr>
+  <tr><td class="m"><span class="mark hollow"></span>Weight</td><td class="r">—</td><td class="t">Pending</td></tr>
+</table>
+<div class="bar"><div class="btn">Sync now</div><p class="foot">Background sync runs about every 3 hours</p></div>
+<div class="home"></div>
+</body></html>

@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T16:01:35.976745+00:00",
+  "title": "Design System: BetterMiFitnessSync",
+  "extensions": {
+    "colorMeta": {
+      "action-ember": {
+        "role": "primary",
+        "displayName": "Ember",
+        "canonical": "#E8552B",
+        "dark": "#EF6236",
+        "tonalRamp": [
+          "#381C14",
+          "#6A2E1D",
+          "#A33C1E",
+          "#E24619",
+          "#E17455",
+          "#E2A18E",
+          "#E9CAC1",
+          "#F7F0EE"
+        ]
+      },
+      "action-ember-text": {
+        "role": "primary",
+        "displayName": "Ember Text",
+        "canonical": "#C4421C",
+        "dark": "#FF8A62",
+        "tonalRamp": [
+          "#371D16",
+          "#68301F",
+          "#9E3F23",
+          "#DB4B20",
+          "#DC7759",
+          "#DFA391",
+          "#E8CBC2",
+          "#F7F0EE"
+        ]
+      },
+      "on-action": {
+        "role": "primary",
+        "displayName": "On Ember",
+        "canonical": "#FFFFFF",
+        "dark": "#FFFFFF",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7E7E7E",
+          "#9B9B9B",
+          "#B8B8B8",
+          "#D5D5D5",
+          "#F2F2F2"
+        ]
+      },
+      "warm-ink": {
+        "role": "neutral",
+        "displayName": "Warm Ink",
+        "canonical": "#2A2522",
+        "dark": "#F3ECE6",
+        "tonalRamp": [
+          "#292624",
+          "#48423E",
+          "#695E58",
+          "#8B7A71",
+          "#A49992",
+          "#BDB7B2",
+          "#D8D4D2",
+          "#F3F2F2"
+        ]
+      },
+      "warm-ink-secondary": {
+        "role": "neutral",
+        "displayName": "Warm Ink Secondary",
+        "canonical": "#6E625A",
+        "dark": "#B3A69C",
+        "tonalRamp": [
+          "#282624",
+          "#48423F",
+          "#695F58",
+          "#8A7B71",
+          "#A49992",
+          "#BDB7B3",
+          "#D8D5D3",
+          "#F3F2F2"
+        ]
+      },
+      "warm-ink-tertiary": {
+        "role": "neutral",
+        "displayName": "Warm Ink Tertiary",
+        "canonical": "#8F837A",
+        "dark": "#8A7E75",
+        "tonalRamp": [
+          "#282624",
+          "#48433F",
+          "#686059",
+          "#887C73",
+          "#A29A93",
+          "#BCB7B3",
+          "#D7D5D3",
+          "#F3F2F2"
+        ]
+      },
+      "placeholder": {
+        "role": "neutral",
+        "displayName": "Placeholder",
+        "canonical": "#7D7169",
+        "dark": "#948880",
+        "tonalRamp": [
+          "#282624",
+          "#48433F",
+          "#685F59",
+          "#897C73",
+          "#A29993",
+          "#BCB7B3",
+          "#D7D5D3",
+          "#F3F2F2"
+        ]
+      },
+      "linen-ground": {
+        "role": "neutral",
+        "displayName": "Linen Ground",
+        "canonical": "#F6F1EB",
+        "dark": "#1A1613",
+        "tonalRamp": [
+          "#2F271E",
+          "#564531",
+          "#806341",
+          "#AD824E",
+          "#BC9E7A",
+          "#CCBAA4",
+          "#DFD6CC",
+          "#F4F2F0"
+        ]
+      },
+      "card-white": {
+        "role": "neutral",
+        "displayName": "Card White",
+        "canonical": "#FFFFFF",
+        "dark": "#27211D",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7E7E7E",
+          "#9B9B9B",
+          "#B8B8B8",
+          "#D5D5D5",
+          "#F2F2F2"
+        ]
+      },
+      "linen-inset": {
+        "role": "neutral",
+        "displayName": "Linen Inset",
+        "canonical": "#F6F1EB",
+        "dark": "#332B26",
+        "tonalRamp": [
+          "#2F271E",
+          "#564531",
+          "#806341",
+          "#AD824E",
+          "#BC9E7A",
+          "#CCBAA4",
+          "#DFD6CC",
+          "#F4F2F0"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#EDE5DC",
+        "dark": "#3A322C",
+        "tonalRamp": [
+          "#2D271F",
+          "#534434",
+          "#7B6246",
+          "#A68056",
+          "#B79C7F",
+          "#C9B9A7",
+          "#DDD6CD",
+          "#F4F2F0"
+        ]
+      },
+      "disabled-fill": {
+        "role": "neutral",
+        "displayName": "Disabled Fill",
+        "canonical": "#EDE5DC",
+        "dark": "#3A322C",
+        "tonalRamp": [
+          "#2D271F",
+          "#534434",
+          "#7B6246",
+          "#A68056",
+          "#B79C7F",
+          "#C9B9A7",
+          "#DDD6CD",
+          "#F4F2F0"
+        ]
+      },
+      "success-green": {
+        "role": "tertiary",
+        "displayName": "Success Green",
+        "canonical": "#3F8F5E",
+        "dark": "#6CC08A",
+        "tonalRamp": [
+          "#1E2F24",
+          "#31563F",
+          "#418159",
+          "#4DAE73",
+          "#79BD93",
+          "#A4CCB3",
+          "#CBDFD3",
+          "#F0F5F2"
+        ]
+      },
+      "success-well": {
+        "role": "tertiary",
+        "displayName": "Success Well",
+        "canonical": "#E5F2EA",
+        "dark": "#22382A",
+        "tonalRamp": [
+          "#1F2E25",
+          "#335440",
+          "#457C5A",
+          "#54A774",
+          "#7EB894",
+          "#A7C9B4",
+          "#CDDDD3",
+          "#F0F4F2"
+        ]
+      },
+      "caution-amber": {
+        "role": "tertiary",
+        "displayName": "Caution Amber",
+        "canonical": "#B5581C",
+        "dark": "#F0A56B",
+        "tonalRamp": [
+          "#362316",
+          "#673C20",
+          "#9D5424",
+          "#D96A22",
+          "#DB8D5B",
+          "#DEB092",
+          "#E7D1C3",
+          "#F7F1EE"
+        ]
+      },
+      "caution-well": {
+        "role": "tertiary",
+        "displayName": "Caution Well",
+        "canonical": "#FBEDE3",
+        "dark": "#3A2A1F",
+        "tonalRamp": [
+          "#372316",
+          "#683D1F",
+          "#9E5623",
+          "#DB6E20",
+          "#DC9059",
+          "#DFB191",
+          "#E8D2C2",
+          "#F7F2EE"
+        ]
+      },
+      "health-red": {
+        "role": "tertiary",
+        "displayName": "Health Red",
+        "canonical": "#E0314B",
+        "dark": "#FF5C74",
+        "tonalRamp": [
+          "#37161B",
+          "#67202A",
+          "#9D2436",
+          "#DA223D",
+          "#DB5A6E",
+          "#DE919D",
+          "#E8C3C8",
+          "#F7EEEF"
+        ]
+      },
+      "health-well": {
+        "role": "tertiary",
+        "displayName": "Health Well",
+        "canonical": "#FDE7EA",
+        "dark": "#3D2228",
+        "tonalRamp": [
+          "#391319",
+          "#6C1A26",
+          "#A61B2E",
+          "#E71431",
+          "#E55165",
+          "#E48C98",
+          "#EAC0C6",
+          "#F7EDEF"
+        ]
+      },
+      "danger-system-red": {
+        "role": "tertiary",
+        "displayName": "System Red",
+        "canonical": "UIColor.systemRed",
+        "dark": "#FF453A",
+        "tonalRamp": [
+          "#3C1210",
+          "#741813",
+          "#B3170E",
+          "#FA0E01",
+          "#F24D44",
+          "#EC8984",
+          "#EEBFBC",
+          "#F8EDEC"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Navigation large titles (greeting); set via UINavigationBar appearance."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Login title."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Home status verdict."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Metric-group counts and fractions, monospaced digits."
+      },
+      "card-title": {
+        "displayName": "Card Title",
+        "purpose": "Card headings, inline nav titles, button labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Lede, Sync metric names, login copy."
+      },
+      "body-small": {
+        "displayName": "Body Small",
+        "purpose": "Verdict detail, card subtitles, rows, banners."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tile captions, row status words, privacy notes."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-rest",
+        "value": "0 1px 1px rgba(0,0,0,0.04), 0 6px 12px rgba(0,0,0,0.05)",
+        "purpose": "Every brandCard; on the shape only."
+      },
+      {
+        "name": "action-glow",
+        "value": "0 6px 12px rgba(232,85,43,0.28)",
+        "purpose": "Enabled primary pill only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "press-spring",
+        "value": "spring(response: 0.3, dampingFraction: 0.7), scale 0.97",
+        "purpose": "The world's one motion: press feedback on buttons, tappable cards and tiles."
+      },
+      {
+        "name": "press-reduced",
+        "value": "opacity 0.85, no scale",
+        "purpose": "Reduce Motion fallback for the press."
+      }
+    ],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Primary Pill",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The screen's one Ember thing: full-width floating action (Sync now, Sign in).",
+      "html": "<button class=\"ds-btn-primary\">Sync now</button>",
+      "css": ".ds-btn-primary{font-family: ui-rounded, 'SF Pro Rounded', -apple-system, system-ui;width:100%;min-height:54px;padding:0 16px;border:none;border-radius:9999px;background:#E8552B;color:#fff;font-size:17px;font-weight:700;box-shadow:0 6px 12px rgba(232,85,43,.28);transition:transform .3s cubic-bezier(.34,1.4,.64,1)} .ds-btn-primary:active{transform:scale(.97)} .ds-btn-primary:focus-visible{outline:3px solid #C4421C;outline-offset:3px} .ds-btn-primary:disabled{background:#EDE5DC;color:#8F837A;box-shadow:none}"
+    },
+    {
+      "name": "Secondary Pill",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Quiet alternative action: white capsule with a hairline stroke.",
+      "html": "<button class=\"ds-btn-secondary\">Use demo account</button>",
+      "css": ".ds-btn-secondary{font-family: ui-rounded, 'SF Pro Rounded', -apple-system, system-ui;width:100%;min-height:50px;padding:0 16px;border-radius:9999px;background:#fff;color:#2A2522;border:1px solid #EDE5DC;font-size:17px;font-weight:600;transition:transform .3s cubic-bezier(.34,1.4,.64,1)} .ds-btn-secondary:active{transform:scale(.97)} .ds-btn-secondary:focus-visible{outline:3px solid #C4421C;outline-offset:3px}"
+    },
+    {
+      "name": "Status Verdict Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "The one calm answer: badge well, rounded verdict, detail line. Turns Caution Well when it is the problem.",
+      "html": "<div class=\"ds-wrap\"><button class=\"ds-verdict ds-press\"><span class=\"ds-badge ok\">&#10003;</span><span><b>Everything's synced</b><small>Synced to Apple Health · 3 hours ago</small></span></button><button class=\"ds-verdict warn ds-press\"><span class=\"ds-badge\">!</span><span><b>Almost done</b><small>Blood Pressure · Some items failed — try Sync again</small></span></button></div>",
+      "css": ".ds-wrap{background:#F6F1EB;padding:16px;display:grid;gap:12px} .ds-verdict{display:flex;gap:14px;align-items:center;text-align:left;width:100%;padding:18px;border:none;border-radius:24px;background:#fff;box-shadow:0 1px 1px rgba(0,0,0,.04),0 6px 12px rgba(0,0,0,.05);font-family: -apple-system, system-ui;} .ds-verdict b{display:block;font-family: ui-rounded, 'SF Pro Rounded', -apple-system, system-ui;font-size:20px;color:#2A2522} .ds-verdict small{font-size:15px;color:#6E625A} .ds-verdict.warn{background:#FBEDE3} .ds-verdict.warn b{color:#B5581C} .ds-badge{flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-weight:700;font-size:20px;background:#fff;color:#B5581C} .ds-badge.ok{background:#E5F2EA;color:#3F8F5E} .ds-verdict:focus-visible{outline:3px solid #C4421C;outline-offset:2px} .ds-press{transition:transform .3s cubic-bezier(.34,1.4,.64,1)} .ds-press:active{transform:scale(.97)} @media (prefers-reduced-motion:reduce){.ds-press{transition:opacity .15s}.ds-press:active{transform:none;opacity:.85}}"
+    },
+    {
+      "name": "Metric-Group Tiles",
+      "kind": "custom",
+      "refersTo": "metric-tile",
+      "description": "Signature: three inset tiles in the Apple Health card; a failed kind turns the tile amber with a fraction.",
+      "html": "<div class=\"ds-hc\"><div class=\"ds-hh\"><span class=\"ds-well\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\"><path fill=\"#E0314B\" d=\"M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4 6.3 4c2.3 0 3.9 1.4 5.7 3.4C13.8 5.4 15.4 4 17.7 4c4 0 5.9 4.4 4.3 7.7C19.5 16.4 12 21 12 21z\"/></svg></span><span><b>Apple Health</b><small>Ready · 13 kinds of data</small></span></div><div class=\"ds-tiles\"><button class=\"ds-tile ds-press\"><b>5</b>Heart &amp; sleep</button><button class=\"ds-tile ds-press\"><b>5</b>Activity</button><button class=\"ds-tile fail ds-press\"><b>2/3</b>Body</button></div></div>",
+      "css": ".ds-hc{background:#fff;border-radius:24px;padding:18px;box-shadow:0 1px 1px rgba(0,0,0,.04),0 6px 12px rgba(0,0,0,.05);font-family: -apple-system, system-ui;} .ds-hh{display:flex;gap:12px;align-items:center;margin-bottom:14px} .ds-hh b{display:block;font-family: ui-rounded, 'SF Pro Rounded', -apple-system, system-ui;font-size:17px;font-weight:600;color:#2A2522} .ds-hh small{font-size:15px;color:#6E625A} .ds-well{width:36px;height:36px;border-radius:11px;background:#FDE7EA;display:grid;place-items:center} .ds-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px} .ds-tile{text-align:left;padding:12px;border:none;border-radius:16px;background:#F6F1EB;color:#6E625A;font-size:13px;font-family: -apple-system, system-ui;} .ds-tile b{display:block;font-family: ui-rounded, 'SF Pro Rounded', -apple-system, system-ui;font-size:22px;font-variant-numeric:tabular-nums;color:#2A2522} .ds-tile.fail{background:#FBEDE3;color:#B5581C} .ds-tile.fail b{color:#B5581C} .ds-tile:focus-visible{outline:3px solid #C4421C;outline-offset:2px} .ds-press{transition:transform .3s cubic-bezier(.34,1.4,.64,1)} .ds-press:active{transform:scale(.97)} @media (prefers-reduced-motion:reduce){.ds-press{transition:opacity .15s}.ds-press:active{transform:none;opacity:.85}}"
+    },
+    {
+      "name": "Row Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Quiet label/value rows in a card (account, background sync); values go amber on failure.",
+      "html": "<div class=\"ds-rows\"><div class=\"ds-row\"><span>Your account</span><span>Demo User</span></div><div class=\"ds-row\"><span>Background sync</span><span class=\"warn\">Failed · 2 h ago</span></div></div>",
+      "css": ".ds-rows{background:#fff;border-radius:24px;padding:4px;box-shadow:0 1px 1px rgba(0,0,0,.04),0 6px 12px rgba(0,0,0,.05);font-family: -apple-system, system-ui;font-size:15px} .ds-row{display:flex;justify-content:space-between;gap:12px;padding:13px 14px;color:#2A2522} .ds-row+.ds-row{border-top:1px solid #EDE5DC} .ds-row span:last-child{color:#6E625A;font-variant-numeric:tabular-nums} .ds-row .warn{color:#B5581C}"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Login and OTP fields: white, 16pt continuous radius, hairline; Ember on focus.",
+      "html": "<input class=\"ds-field\" placeholder=\"Email or phone\">",
+      "css": ".ds-field{font-family: -apple-system, system-ui;width:100%;min-height:52px;padding:14px;border-radius:16px;border:1px solid #EDE5DC;background:#fff;color:#2A2522;font-size:17px;caret-color:#E8552B} .ds-field::placeholder{color:#7D7169} .ds-field:focus-visible{outline:none;border:2px solid #E8552B}"
+    },
+    {
+      "name": "Tab Bar",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Native tab bar on translucent linen; selected item Ember.",
+      "html": "<nav class=\"ds-tabs\"><a class=\"on\" href=\"#\">Home</a><a href=\"#\">Sync</a><a href=\"#\">Settings</a></nav>",
+      "css": ".ds-tabs{display:flex;justify-content:space-around;padding:8px 0 12px;background:rgba(246,241,235,.92);backdrop-filter:blur(20px);border-top:1px solid rgba(0,0,0,.08);font-family: -apple-system, system-ui;font-size:10px;font-weight:500} .ds-tabs a{color:#8E8E93;text-decoration:none} .ds-tabs a.on{color:#E8552B} .ds-tabs a:focus-visible{outline:2px solid #C4421C}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Calm Helper on Warm Linen",
+    "overview": "The app is a friendly, plain-spoken helper. White cards sit on a warm linen ground, and one calm card says whether your band's data reached Apple Health. The healthy state is quiet: ink on white, a green check, a time. A problem turns its own card burnt amber, names the fix, and puts that fix one tap away. The only saturated colour on any screen is the ember orange of the thing you can press.\n\nThe world is native iOS with a warm skin. It keeps the system tab bar, navigation bars with large titles, grouped lists, toggles and a segmented control. It retints them with the linen ground (bars blur over the ground at 92% opacity, not the system's cool grey) and sets titles in SF Pro Rounded. It rejects the stock grouped-settings utility look of system grey, coloured icon tiles and lists of rows on Home. It also rejects anything that reads as an official Xiaomi app.\n\nDensity is relaxed: one column with 16pt margins, 12pt between cards, and generous 18pt card padding. Everything follows Dynamic Type, works in light and dark mode, and mirrors for right-to-left text across 23 locales. That includes the icon wells, which scale with `@ScaledMetric`. There is exactly one motion, the soft press spring.",
+    "keyCharacteristics": [
+      "Warm linen ground, white cards with 24pt continuous corners and a soft two-layer shadow.",
+      "One ember action colour, reserved for things you can press.",
+      "Status colour (green, amber) lives inside cards only and always carries meaning.",
+      "SF Pro Rounded for titles and numbers, SF Pro for body, all Dynamic Type.",
+      "Native navigation and controls, retinted rather than replaced.",
+      "One motion: a soft spring on press, which becomes an opacity dip under Reduce Motion."
+    ],
+    "rules": [
+      {
+        "name": "The Ember Means Press Rule",
+        "body": "Ember appears only on things the user can press. A screen has one Ember fill, the primary pill. If it is not tappable, it is not Ember.",
+        "section": "colors"
+      },
+      {
+        "name": "The Status Stays Home Rule",
+        "body": "Green and amber appear inside cards, tiles, banners and rows, never as page decoration, headers or tab tint. Amber always names a problem that has a fix.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warm Grey Rule",
+        "body": "No system cool greys on surfaces or bars. Neutrals come from the warm ink and linen family.",
+        "section": "colors"
+      },
+      {
+        "name": "The Rounded Is For Voice And Numbers Rule",
+        "body": "Use the rounded face for titles, verdicts and counts only. Paragraphs, rows and controls stay in SF Pro.",
+        "section": "typography"
+      },
+      {
+        "name": "The Dynamic Type Only Rule",
+        "body": "Every size is a text style. No fixed point sizes, and numbers use monospaced digits so times and counts don't jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Inside Rule",
+        "body": "Only cards and the primary pill cast shadows. Anything inside a card is a flat tonal well.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep Ember for pressable things: one primary pill per screen, plus tint on native controls.",
+      "**Do** pair each status colour with its own well (Success Well, Caution Well), and keep both inside a card.",
+      "**Do** turn the whole card or tile amber when it is the problem, and say the fix in plain words.",
+      "**Do** use Brand tokens with their light/dark pairs. Never write a raw hex in a view.",
+      "**Do** set titles and counts in `Brand.rounded`, and use text styles with monospaced digits for numbers.",
+      "**Do** use the native tab bar, lists, toggles and segmented control, retinted with the linen ground.",
+      "**Do** give every pressable card or tile the press spring, with the Reduce Motion fallback.",
+      "**Do** let rows wrap and tiles restack (`ViewThatFits`) so long translations and accessibility sizes survive. Use leading/trailing, never left/right."
+    ],
+    "donts": [
+      "**Don't** use Ember for decoration, headings, icons or status.",
+      "**Don't** put green or amber on the page ground, in nav bars or in the tab bar.",
+      "**Don't** use system cool grey (`systemGroupedBackground`) as a surface.",
+      "**Don't** add shadows to elements inside a card.",
+      "**Don't** add motion beyond the press spring.",
+      "**Don't** use fixed font sizes."
+    ]
+  }
+}
