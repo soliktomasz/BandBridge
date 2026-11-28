@@ -32,6 +32,6 @@ If this policy changes, the new version will be published at this address with a
 
 ## Contact
 
-Questions about this policy: open an issue at https://github.com/soliktomasz/BetterMiFitnessSync/issues
+Questions about this policy: open an issue at https://github.com/soliktomasz/BandBridge/issues
 
 BandBridge is not affiliated with or endorsed by Xiaomi.

@@ -23,5 +23,5 @@ The app icon is drawn in code: `swift Tools/make-app-icon.swift Resources/Assets
 
 ## Website
 
-`docs/` holds the static GitHub Pages site (landing, privacy policy, support): https://soliktomasz.github.io/BetterMiFitnessSync/
+`docs/` holds the static GitHub Pages site (landing, privacy policy, support): https://soliktomasz.github.io/BandBridge/
 Enable it once in the repo's Settings › Pages: Deploy from a branch, `main`, folder `/docs`.
