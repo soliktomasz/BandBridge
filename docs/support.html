@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · BandBridge</title>
+<meta name="description" content="Help with signing in, Apple Health access and syncing in BandBridge.">
+<meta name="theme-color" content="#F6F1EB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1A1613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5a10.5 10.5 0 0 0-3.3 20.5c.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.2-3.5-1.2-.5-1.2-1.2-1.5-1.2-1.5-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.5 1.1 3.1.8.1-.7.4-1.1.7-1.4-2.3-.3-4.8-1.2-4.8-5.1 0-1.1.4-2.1 1.1-2.8-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 2.9 1.1a10 10 0 0 1 5.2 0c2-1.4 2.9-1.1 2.9-1.1.6 1.4.2 2.5.1 2.8.7.7 1.1 1.7 1.1 2.8 0 4-2.5 4.8-4.8 5.1.4.3.7 1 .7 2v2.9c0 .3.2.6.7.5A10.5 10.5 0 0 0 12 1.5z"/></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="./"><img src="assets/icon-180.png" alt="" width="38" height="38">BandBridge</a>
+  <ul>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="support.html" aria-current="page">Support</a></li>
+    <li><a href="https://github.com/soliktomasz/BetterMiFitnessSync">GitHub</a></li>
+  </ul>
+</nav>
+
+<main id="main" class="doc">
+  <h1>Support</h1>
+  <p class="updated">Most problems show up on the Home screen as an amber card that names the fix. If yours doesn't, start here.</p>
+
+  <div class="qs">
+    <details class="q">
+      <summary><h2>Signing in asks for a code or a picture</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+      <div class="answer">
+        <p>Xiaomi sometimes checks that it's really you. BandBridge shows Xiaomi's own steps as they come:</p>
+        <ul>
+          <li><strong>Picture captcha:</strong> type the code you see. Tap <strong>New picture</strong> if it's hard to read.</li>
+          <li><strong>Email code:</strong> Xiaomi emails a code to the address on your account. Enter it in the boxes.</li>
+          <li><strong>Browser login:</strong> occasionally Xiaomi still needs a one-time browser login to trust your device. Sign in with Xiaomi in the browser, copy the page link once you see “ok”, then paste it back into the app. You can also choose browser login yourself from the sign-in screen.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="q">
+      <summary><h2>“Apple Health access is off”</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+      <div class="answer">
+        <p>BandBridge can only write the kinds of data you allowed. Tap the card's fix, or open <strong>Settings › Health › Data Access &amp; Devices › BandBridge</strong> and turn on the kinds you want. Permissions are per kind of data, so a partly granted set syncs only those kinds.</p>
+      </div>
+    </details>
+
+    <details class="q">
+      <summary><h2>It doesn't sync in the background</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+      <div class="answer">
+        <p>iOS decides when background work runs, so background syncs are not on a fixed schedule. To help it along:</p>
+        <ul>
+          <li>Turn on <strong>Background auto-sync</strong> in BandBridge's Settings.</li>
+          <li>Make sure <strong>Background App Refresh</strong> is on for BandBridge in the iPhone's Settings, and Low Power Mode is off.</li>
+          <li>Opening the app always catches up, and you can add the BandBridge sync action to a Shortcuts automation.</li>
+        </ul>
+        <p>Home shows when the last background sync ran.</p>
+      </div>
+    </details>
+
+    <details class="q">
+      <summary><h2>Some kinds of data failed</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+      <div class="answer">
+        <p>Home names the kinds that failed. Tap <strong>Sync now</strong> to try again. If Xiaomi is limiting requests, wait a little and retry. The Sync tab shows the exact error for each kind, which is useful if you report the problem.</p>
+      </div>
+    </details>
+
+    <details class="q">
+      <summary><h2>My Xiaomi session expired</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+      <div class="answer">
+        <p>BandBridge refreshes the session by itself when it can. When it can't, Home shows “Please sign in again”. Sign out in Settings and sign back in.</p>
+      </div>
+    </details>
+
+    <details class="q">
+      <summary><h2>Will I get duplicates in Apple Health?</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+      <div class="answer">
+        <p>No. Every record BandBridge writes carries its own ID, and it checks Apple Health before writing, so syncing the same days again updates them instead of adding copies.</p>
+      </div>
+    </details>
+
+    <details class="q">
+      <summary><h2>How do I remove my data?</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+      <div class="answer">
+        <p>Signing out deletes the Xiaomi session and your settings from the iPhone. Deleting the app removes everything it stored. Data already written to Apple Health stays there until you delete it in the Health app. See the <a href="privacy.html">privacy policy</a> for the details.</p>
+      </div>
+    </details>
+  </div>
+
+  <h2>Still stuck?</h2>
+  <p>Open an issue on GitHub. Say which iPhone and iOS version you have, what the Home or Sync screen shows, and what you expected. <strong>Never post your password, email codes or health data.</strong></p>
+  <div class="actions" style="margin-top:20px">
+    <a class="pill pill-secondary" href="https://github.com/soliktomasz/BetterMiFitnessSync/issues"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Open an issue</a>
+  </div>
+</main>
+
+<footer class="footer">
+  <p>BandBridge is not affiliated with or endorsed by Xiaomi. Apple Health is a trademark of Apple Inc.</p>
+  <ul>
+    <li><a href="./">Home</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+  </ul>
+</footer>
+</body>
+</html>

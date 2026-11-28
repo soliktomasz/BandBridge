@@ -20,3 +20,8 @@ The project is generated from `project.yml`; after adding files run `xcodegen ge
 | `Resources/` | 23 locales converted from the moko-resources XML, app icon, Info.plist |
 
 The app icon is drawn in code: `swift Tools/make-app-icon.swift Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png`.
+
+## Website
+
+`docs/` holds the static GitHub Pages site (landing, privacy policy, support): https://soliktomasz.github.io/BetterMiFitnessSync/
+Enable it once in the repo's Settings › Pages: Deploy from a branch, `main`, folder `/docs`.

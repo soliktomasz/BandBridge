@@ -1,6 +1,6 @@
 # BandBridge: Sync to Health — Privacy Policy
 
-Last updated: November 27, 2026
+Last updated: November 28, 2026
 
 BandBridge copies your Mi Fitness data into Apple Health. It runs entirely on your iPhone. The developer runs no servers and collects no data about you.
 
@@ -32,6 +32,6 @@ If this policy changes, the new version will be published at this address with a
 
 ## Contact
 
-Questions about this policy: [your contact email]
+Questions about this policy: open an issue at https://github.com/soliktomasz/BetterMiFitnessSync/issues
 
 BandBridge is not affiliated with or endorsed by Xiaomi.

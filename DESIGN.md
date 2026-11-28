@@ -136,6 +136,14 @@ Density is relaxed: one column with 16pt margins, 12pt between cards, and genero
 - Native navigation and controls, retinted rather than replaced.
 - One motion: a soft spring on press, which becomes an opacity dip under Reduce Motion.
 
+### On the Web
+The GitHub Pages site (docs/) carries the same world in static HTML and CSS.
+- **Tokens:** CSS custom properties mirror the Brand tokens one for one, light values at the root and the sidecar's dark values under `prefers-color-scheme: dark`. The card rest shadow deepens in dark mode.
+- **Type:** `ui-rounded` stands in for SF Pro Rounded and `system-ui` for SF Pro, with the same split: rounded for headlines, card titles and numbers, system for reading text.
+- **Question cards:** each question is a native `details` card (Card White, 24px, card rest shadow). Its summary presses with the spring (scale 0.985), and only the plus glyph in its inset toggle well rotates to a cross on open.
+- **App UI as proof:** answers hold live HTML slices of the app (the verdict card, metric tiles, the sync-range segmented control, the auto-sync row) built from the same tokens, never screenshots.
+- **Custody line:** one labelled line, band to Xiaomi to iPhone to Apple Health, fading from Hairline into Health Red where it reaches the Apple Health heart well.
+
 ## Colors
 
 A warm, low-chroma linen-and-ink palette with one ember accent and two status pairs, each a colour plus its pale well. Every token is a light/dark pair. The frontmatter holds the light value, and the sidecar records the dark value.

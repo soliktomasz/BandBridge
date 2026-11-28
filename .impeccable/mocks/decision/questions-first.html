@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Questions first</title>
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1440px;height:900px;overflow:hidden;background:#F6F1EB;color:#2A2522;font:17px/1.45 system-ui,-apple-system,sans-serif}
+.r{font-family:ui-rounded,"SF Pro Rounded",system-ui,sans-serif}
+nav{display:flex;align-items:center;justify-content:space-between;padding:28px 96px}
+.brand{display:flex;gap:12px;align-items:center;font-weight:700;font-size:20px}
+.mark{width:36px;height:36px;border-radius:11px;background:#E8552B}
+nav a{color:#C4421C;font-weight:600;text-decoration:none;margin-left:28px;font-size:16px}
+.wrap{display:grid;grid-template-columns:520px 1fr;gap:72px;padding:40px 96px 0}
+h1{font-size:64px;line-height:1.02;font-weight:700;letter-spacing:-.01em}
+.lede{font-size:21px;color:#6E625A;margin:22px 0 30px;max-width:30ch}
+.cta{display:flex;gap:12px;align-items:center}
+.pill{height:54px;padding:0 26px;border-radius:999px;display:inline-flex;align-items:center;font-weight:700;font-size:17px}
+.soon{background:#2A2522;color:#fff}
+.gh{background:#fff;border:1px solid #EDE5DC;color:#2A2522}
+.note{font-size:14px;color:#8F837A;margin-top:16px}
+.qs{display:flex;flex-direction:column;gap:14px}
+.q{background:#fff;border-radius:24px;padding:22px 26px;box-shadow:0 1px 1px rgba(0,0,0,.04),0 6px 24px rgba(0,0,0,.05)}
+.q h2{font-size:24px;font-weight:700}
+.q.closed{display:flex;justify-content:space-between;align-items:center}
+.q.closed h2{font-size:20px;font-weight:600}
+.plus{width:32px;height:32px;border-radius:10px;background:#F6F1EB;display:grid;place-items:center;color:#6E625A;font-weight:700}
+.path{display:flex;align-items:center;margin:22px 0 14px}
+.hop{flex:1;text-align:center}
+.hop b{display:block;font-size:15px}
+.hop span{font-size:13px;color:#6E625A}
+.dot{width:56px;height:56px;border-radius:17px;margin:0 auto 10px;display:grid;place-items:center;font-size:24px}
+.line{flex:0 0 40px;height:2px;background:#EDE5DC;margin-bottom:46px}
+.ans{font-size:16px;color:#6E625A;max-width:58ch}
+.ok{display:flex;gap:16px;align-items:center;margin-top:18px;background:#F6F1EB;border-radius:16px;padding:14px 16px}
+.badge{width:44px;height:44px;border-radius:13px;background:#E5F2EA;color:#3F8F5E;display:grid;place-items:center;font-weight:800}
+</style></head><body>
+<nav><div class="brand r"><div class="mark"></div>BandBridge</div>
+<div><a href="#">How it works</a><a href="#">Privacy</a><a href="#">Support</a><a href="#">GitHub</a></div></nav>
+<div class="wrap">
+ <div>
+  <h1 class="r">Your Mi band's data, in Apple Health.</h1>
+  <p class="lede">BandBridge copies sleep, heart rate, workouts and ten more kinds of data from Mi Fitness to Apple Health. On your iPhone, nowhere else.</p>
+  <div class="cta"><span class="pill soon r">Coming soon to the App Store</span><a class="pill gh r">View the source</a></div>
+  <p class="note">Free · iPhone, iOS 17 or later · Not affiliated with Xiaomi</p>
+ </div>
+ <div class="qs">
+  <div class="q">
+   <h2 class="r">Where does my Xiaomi login go?</h2>
+   <div class="path">
+    <div class="hop"><div class="dot" style="background:#F6F1EB">⌚</div><b>Your band</b><span>Mi Fitness app</span></div>
+    <div class="line"></div>
+    <div class="hop"><div class="dot" style="background:#F6F1EB">☁</div><b>Xiaomi</b><span>account.xiaomi.com</span></div>
+    <div class="line"></div>
+    <div class="hop"><div class="dot" style="background:#F6F1EB">▯</div><b>Your iPhone</b><span>Keychain</span></div>
+    <div class="line"></div>
+    <div class="hop"><div class="dot" style="background:#FDE7EA;color:#E0314B">♥</div><b>Apple Health</b><span>13 kinds</span></div>
+   </div>
+   <p class="ans">Your password goes only to Xiaomi to sign in and is never stored. There is no BandBridge server in the middle.</p>
+   <div class="ok"><div class="badge">✓</div><div><b class="r">You're up to date</b><div style="font-size:14px;color:#6E625A">Synced to Apple Health · 3 hours ago</div></div></div>
+  </div>
+  <div class="q closed"><h2 class="r">What ends up in Apple Health?</h2><div class="plus">+</div></div>
+  <div class="q closed"><h2 class="r">Do I have to open it every day?</h2><div class="plus">+</div></div>
+  <div class="q closed"><h2 class="r">What if something stops syncing?</h2><div class="plus">+</div></div>
+ </div>
+</div>
+</body></html>

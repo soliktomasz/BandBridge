@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Thirteen tiles</title>
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1440px;height:900px;overflow:hidden;background:#F6F1EB;color:#2A2522;font:17px/1.45 system-ui,-apple-system,sans-serif}
+.r{font-family:ui-rounded,"SF Pro Rounded",system-ui,sans-serif}
+nav{display:flex;align-items:center;justify-content:space-between;padding:28px 96px}
+.brand{display:flex;gap:12px;align-items:center;font-weight:700;font-size:20px}
+.mark{width:36px;height:36px;border-radius:11px;background:#E8552B}
+nav a{color:#C4421C;font-weight:600;text-decoration:none;margin-left:28px;font-size:16px}
+header{display:flex;justify-content:space-between;align-items:flex-end;padding:28px 96px 32px}
+h1{font-size:60px;line-height:1.02;font-weight:700;max-width:13ch}
+.side{max-width:400px}
+.side p{color:#6E625A;font-size:19px;margin-bottom:18px}
+.pill{height:54px;padding:0 26px;border-radius:999px;display:inline-flex;align-items:center;font-weight:700;font-size:17px;margin-right:8px}
+.soon{background:#2A2522;color:#fff}.gh{background:#fff;border:1px solid #EDE5DC}
+.card{margin:0 96px;background:#fff;border-radius:28px;padding:28px;box-shadow:0 1px 1px rgba(0,0,0,.04),0 8px 30px rgba(0,0,0,.06)}
+.head{display:flex;gap:16px;align-items:center;margin-bottom:22px}
+.heart{width:52px;height:52px;border-radius:16px;background:#FDE7EA;color:#E0314B;display:grid;place-items:center;font-size:26px}
+.head b{font-size:22px}.head span{display:block;color:#6E625A;font-size:15px}
+.groups{display:grid;grid-template-columns:5fr 5fr 3fr;gap:20px}
+.g h3{font-size:14px;color:#6E625A;font-weight:600;margin:0 0 10px 4px}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.g:last-child .tiles{grid-template-columns:1fr}
+.t{background:#F6F1EB;border-radius:16px;padding:14px 16px;min-height:78px}
+.t b{display:block;font-size:17px}
+.t span{font-size:13px;color:#6E625A}
+.t.w{background:#FBEDE3}.t.w b{color:#B5581C}
+</style></head><body>
+<nav><div class="brand r"><div class="mark"></div>BandBridge</div>
+<div><a href="#">Privacy</a><a href="#">Support</a><a href="#">GitHub</a></div></nav>
+<header>
+ <h1 class="r">Thirteen kinds of data. One tap.</h1>
+ <div class="side"><p>Everything your Mi band records, copied from Mi Fitness into Apple Health, on your iPhone.</p>
+ <span class="pill soon r">Coming soon to the App Store</span><span class="pill gh r">Source</span></div>
+</header>
+<div class="card">
+ <div class="head"><div class="heart">♥</div><div><b class="r">Apple Health</b><span>Ready · 13 kinds of data</span></div></div>
+ <div class="groups">
+  <div class="g"><h3>Heart &amp; sleep</h3><div class="tiles">
+   <div class="t"><b class="r">Heart rate</b><span>All-day samples</span></div>
+   <div class="t"><b class="r">Sleep</b><span>Core, deep, REM, awake</span></div>
+   <div class="t"><b class="r">HRV</b><span>Heart rate variability</span></div>
+   <div class="t"><b class="r">Blood oxygen</b><span>SpO2 readings</span></div>
+   <div class="t"><b class="r">Resting heart rate</b><span>Daily value</span></div>
+  </div></div>
+  <div class="g"><h3>Activity</h3><div class="tiles">
+   <div class="t"><b class="r">Steps</b><span>Per interval</span></div>
+   <div class="t"><b class="r">Distance</b><span>Walking and running</span></div>
+   <div class="t"><b class="r">Active energy</b><span>Calories burned</span></div>
+   <div class="t"><b class="r">VO2 max</b><span>Cardio fitness</span></div>
+   <div class="t"><b class="r">Workouts</b><span>GPS route, splits, heart rate</span></div>
+  </div></div>
+  <div class="g"><h3>Body</h3><div class="tiles">
+   <div class="t"><b class="r">Weight</b><span>Both directions</span></div>
+   <div class="t"><b class="r">Blood pressure</b><span>Systolic, diastolic</span></div>
+   <div class="t"><b class="r">Temperature</b><span>Body temperature</span></div>
+  </div></div>
+ </div>
+</div>
+</body></html>

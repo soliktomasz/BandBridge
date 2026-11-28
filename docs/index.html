@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BandBridge: Sync to Health</title>
+<meta name="description" content="BandBridge copies your Mi Fitness data (sleep, heart rate, workouts and more) into Apple Health. It runs on your iPhone, with no server in between.">
+<meta name="theme-color" content="#F6F1EB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1A1613" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="BandBridge: Sync to Health">
+<meta property="og:description" content="Your Mi band's data, in Apple Health. On your iPhone, with no server in between.">
+<meta property="og:image" content="assets/icon-180.png">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-band" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2h6M9 22h6M10 2v5M14 2v5M10 17v5M14 17v5"/><rect x="5" y="7" width="14" height="10" rx="5"/><path d="M12 14.2 10 12.3a1.2 1.2 0 0 1 2-1.3 1.2 1.2 0 0 1 2 1.3z" fill="currentColor" stroke-width="1"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H8a5 5 0 1 1 1.1-9.9A6 6 0 0 1 20.6 11 4 4 0 0 1 17.5 19z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.4C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.5 1.2 4.4 2.6.9-1.4 2.3-2.6 4.4-2.6 3.6 0 5.7 3.7 4.2 7.1C19.5 16.4 12 21 12 21z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 6v8M12 18.5v.01"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5a10.5 10.5 0 0 0-3.3 20.5c.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.2-3.5-1.2-.5-1.2-1.2-1.5-1.2-1.5-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.5 1.1 3.1.8.1-.7.4-1.1.7-1.4-2.3-.3-4.8-1.2-4.8-5.1 0-1.1.4-2.1 1.1-2.8-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 2.9 1.1a10 10 0 0 1 5.2 0c2-1.4 2.9-1.1 2.9-1.1.6 1.4.2 2.5.1 2.8.7.7 1.1 1.7 1.1 2.8 0 4-2.5 4.8-4.8 5.1.4.3.7 1 .7 2v2.9c0 .3.2.6.7.5A10.5 10.5 0 0 0 12 1.5z"/></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="./"><img src="assets/icon-180.png" alt="" width="38" height="38">BandBridge</a>
+  <ul>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="support.html">Support</a></li>
+    <li><a href="https://github.com/soliktomasz/BetterMiFitnessSync">GitHub</a></li>
+  </ul>
+</nav>
+
+<main id="main">
+  <div class="hero">
+    <section class="pitch" aria-labelledby="title">
+      <h1 id="title">Your Mi&nbsp;band's data, in Apple&nbsp;Health.</h1>
+      <p class="lede">BandBridge copies sleep, heart rate, workouts and ten more kinds of data from your Mi Fitness account into Apple Health. It runs on your iPhone, with no server in between.</p>
+      <div class="actions">
+        <span class="pill badge-soon"><span><small>Coming soon to the</small>App Store</span></span>
+        <a class="pill pill-secondary" href="https://github.com/soliktomasz/BetterMiFitnessSync"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>View the source</a>
+      </div>
+      <p class="facts">For iPhone with iOS 17 or later. Not affiliated with Xiaomi.</p>
+    </section>
+
+    <section class="qs" aria-label="Questions and answers">
+      <details class="q" open>
+        <summary><h2>Where do my Xiaomi login and data go?</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer">
+          <ol class="path" aria-label="The route your data takes">
+            <li><div class="hop-icon"><svg class="icon" aria-hidden="true"><use href="#i-band"/></svg></div><b>Your band</b><span>via Mi Fitness</span></li>
+            <li><div class="hop-icon"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg></div><b>Xiaomi</b><span>your account</span></li>
+            <li><div class="hop-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></div><b>Your iPhone</b><span>BandBridge</span></li>
+            <li><div class="hop-icon health"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></div><b>Apple Health</b><span>13 kinds of data</span></li>
+          </ol>
+          <p>Your password goes only to Xiaomi, to sign in, and is not stored. The session Xiaomi hands back stays in your iPhone's Keychain. <strong>There is no BandBridge server.</strong> The developer never sees your login or your health data.</p>
+          <div class="verdict" role="img" aria-label="Example of the app's status card: You're up to date, synced to Apple Health 3 hours ago">
+            <div class="well"><svg class="icon"><use href="#i-check"/></svg></div>
+            <div><b>You're up to date</b><span>Synced to Apple Health · 3 hours ago</span></div>
+          </div>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><h2>What ends up in Apple Health?</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer">
+          <p>Thirteen kinds of data, grouped the way the app shows them. Turn any of them off in Settings, and choose how far back to sync: 1, 7, 14 or 30 days.</p>
+          <div class="groups">
+            <div><h3>Heart &amp; sleep</h3><ul class="tiles">
+              <li><b>Heart rate</b><span>All-day samples</span></li>
+              <li><b>Sleep</b><span>With sleep stages</span></li>
+              <li><b>HRV</b><span>Heart rate variability</span></li>
+              <li><b>Blood oxygen</b><span>SpO2 readings</span></li>
+              <li><b>Resting heart rate</b><span>Daily value</span></li>
+            </ul></div>
+            <div><h3>Activity</h3><ul class="tiles">
+              <li><b>Steps</b><span>Through the day</span></li>
+              <li><b>Distance</b><span>Walking and running</span></li>
+              <li><b>Active energy</b><span>Calories burned</span></li>
+              <li><b>VO2 max</b><span>Cardio fitness</span></li>
+              <li><b>Workouts</b><span>GPS route, splits, heart rate</span></li>
+            </ul></div>
+            <div><h3>Body</h3><ul class="tiles">
+              <li><b>Weight</b><span>Both ways with Mi Fitness</span></li>
+              <li><b>Blood pressure</b><span>Systolic and diastolic</span></li>
+              <li><b>Temperature</b><span>Body temperature</span></li>
+            </ul></div>
+          </div>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><h2>Do I have to open it every day?</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer">
+          <p>No. Set it up once and it keeps Apple Health filled on its own.</p>
+          <ul class="checks">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Background auto-sync</strong> runs when iOS gives it time.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Opening the app</strong> catches up on anything new.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>A Shortcuts action</strong> lets you sync from an automation.</span></li>
+          </ul>
+          <div class="ui" role="img" aria-label="Example of BandBridge Settings: sync range set to 7 days, background auto-sync switched on">
+            <span class="ui-label">Sync range</span>
+            <div class="seg"><span>1 day</span><span class="on">7 days</span><span>14 days</span><span>30 days</span></div>
+            <span class="ui-label">Auto-sync</span>
+            <div class="ui-row"><span>Background auto-sync</span><span class="switch"></span></div>
+          </div>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><h2>What if something stops syncing?</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer">
+          <p>The status card on Home turns amber, says what went wrong in plain words, and puts the fix one tap away. An expired Xiaomi session, Health access switched off, or a kind of data that failed: each one names its fix.</p>
+          <div class="verdict warn" role="img" aria-label="Example of a warning card: Apple Health access is off. Grant write access so this app can write data to Apple Health. Fix.">
+            <div class="well"><svg class="icon"><use href="#i-alert"/></svg></div>
+            <div><b>Apple Health access is off</b><span>Grant write access so this app can write data to Apple Health.</span></div>
+            <span class="fix" aria-hidden="true">Fix</span>
+          </div>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><h2>What will I see when I open it?</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer">
+          <p>One calm screen. A card tells you whether your data reached Apple Health and when. Below it, how many kinds of data are flowing in each group, and when the last background sync ran. When everything is fine, that is all there is to read.</p>
+          <div class="ui" role="img" aria-label="Example of the BandBridge Home screen: You're up to date, synced to Apple Health 1 hour ago. Heart and sleep 5, Activity 5, Body 3. Background sync 1 hour ago.">
+            <span class="ui-label">Example</span>
+            <div class="verdict flush">
+              <div class="well"><svg class="icon"><use href="#i-check"/></svg></div>
+              <div><b>You're up to date</b><span>Synced to Apple Health · 1 hour ago</span></div>
+            </div>
+            <div class="counts">
+              <div><b>5</b><span>Heart &amp; sleep</span></div>
+              <div><b>5</b><span>Activity</span></div>
+              <div><b>3</b><span>Body</span></div>
+            </div>
+            <div class="ui-row"><span>Background sync</span><span class="muted">1 hour ago</span></div>
+          </div>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><h2>What do I need?</h2><span class="toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer">
+          <ul class="checks">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>An iPhone with iOS 17 or later.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>A Xiaomi band or watch that syncs to the Mi Fitness app.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Your Xiaomi account login. BandBridge picks the right Mi server for your region by itself.</span></li>
+          </ul>
+          <p style="margin-top:14px">BandBridge is an independent app. It is not made, affiliated with or endorsed by Xiaomi.</p>
+        </div>
+      </details>
+    </section>
+  </div>
+
+  <section class="close" aria-labelledby="close-title">
+    <div class="close-card">
+      <div class="who">
+        <img src="assets/icon-180.png" alt="" width="72" height="72">
+        <div>
+          <h2 id="close-title">BandBridge: Sync to Health</h2>
+          <p>Coming soon to the App Store. Until then, the source is on GitHub.</p>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="pill pill-secondary" href="https://github.com/soliktomasz/BetterMiFitnessSync"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>View the source</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>BandBridge is not affiliated with or endorsed by Xiaomi. Apple Health is a trademark of Apple Inc.</p>
+  <ul>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="support.html">Support</a></li>
+  </ul>
+</footer>
+</body>
+</html>
