@@ -68,12 +68,11 @@ final class LoginStore: ObservableObject {
     func signIn() {
         let e = email.trimmingCharacters(in: .whitespaces)
         guard !e.isBlank, !password.isBlank else { return }
+        if DemoAccount.isReviewLogin(email: e, password: password) { return signInDemo() }
         run { try await self.handle(self.auth.login(email: e, password: self.password, deviceId: Prefs.ensureDeviceId())) }
     }
 
-    #if DEBUG
     func signInDemo() { run { await self.persistAndSucceed(DemoAccount.credentials) } }
-    #endif
 
     private func run(_ body: @escaping @MainActor () async throws -> Void) {
         isLoading = true

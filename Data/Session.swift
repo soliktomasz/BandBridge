@@ -154,9 +154,7 @@ actor MiSession {
 
     private func doRefresh() async -> SessionRefreshResult {
         guard let current = Prefs.loadCredentials() else { return .needsReLogin("No saved credentials") }
-        #if DEBUG
         if DemoAccount.isDemo(current) { return .success }
-        #endif
         if current.passToken.isBlank { return .needsReLogin("No passToken saved — sign in again to stay connected across days") }
         if current.deviceId.isBlank { return .needsReLogin("No deviceId saved — sign in again") }
         do {

@@ -128,6 +128,14 @@ final class DataTests: XCTestCase {
         XCTAssertTrue(DemoAccount.isDemo(DemoAccount.credentials))
     }
 
+    func testReviewLoginNeedsExactPassword() {
+        let pw = DemoAccount.reviewPassword
+        XCTAssertTrue(DemoAccount.isReviewLogin(email: " Review@BandBridge.demo ", password: pw))
+        XCTAssertFalse(DemoAccount.isReviewLogin(email: DemoAccount.reviewEmail, password: pw + "x"))
+        XCTAssertFalse(DemoAccount.isReviewLogin(email: DemoAccount.reviewEmail, password: ""))
+        XCTAssertFalse(DemoAccount.isReviewLogin(email: "someone@example.com", password: pw))
+    }
+
     func testHealthVersionsAreStableAndPositive() {
         XCTAssertEqual(HealthRecordIds.version(1, "a"), HealthRecordIds.version(1, "a"))
         XCTAssertNotEqual(HealthRecordIds.version(1, "a"), HealthRecordIds.version(1, "b"))

@@ -21,9 +21,7 @@ final class MiDataClient {
     }
 
     func encryptedPost(host: String, path: String, signPath: String, payload: String) async throws -> Any {
-        #if DEBUG
         if DemoAccount.isDemo(credentials) { return try DemoAccount.response(path: path, payload: payload) }
-        #endif
         let enc = MiCloudSigner.buildEncryptedRequest(path: signPath, ssecurity: credentials.ssecurity, plaintext: payload)
         let form = formEncode([("_nonce", enc.nonce), ("data", enc.data), ("rc4_hash__", enc.rc4Hash), ("signature", enc.signature)])
         let identity = credentials.cUserId.isBlank ? "userId=\(credentials.userId)" : "cUserId=\(credentials.cUserId)"
@@ -106,10 +104,17 @@ struct FdsClient {
     }
 }
 
-#if DEBUG
-/// Debug-only offline account: `MiDataClient` answers from generated data instead of the Mi cloud,
+/// Offline account: `MiDataClient` answers from generated data instead of the Mi cloud,
 /// so the real parsers, sync engine and HealthKit writes all run without a Xiaomi login.
+/// Debug builds show a button for it; App Review reaches it in Release with `reviewEmail` + `reviewPassword`.
 enum DemoAccount {
+    static let reviewEmail = "review@bandbridge.demo"
+    static let reviewPassword = "BB-54385f7f5e49"
+    /// Password-gated so a real user can never stumble into writing fake data to their Health app.
+    static func isReviewLogin(email: String, password: String) -> Bool {
+        email.trimmingCharacters(in: .whitespaces).caseInsensitiveCompare(reviewEmail) == .orderedSame && password == reviewPassword
+    }
+
     static let credentials = MiCredentials(userId: "demo", ssecurity: "demo", serviceToken: "demo", passToken: "demo",
                                            deviceId: "demo-device", region: "de")
     static func isDemo(_ c: MiCredentials) -> Bool { c.userId == credentials.userId }
@@ -223,4 +228,3 @@ enum DemoAccount {
         }
     }
 }
-#endif
